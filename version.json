@@ -1,1 +1,1 @@
-{"version":"v0.34 (2026-12-04 12:25)","bin":"capteur-fuite.bin","taille":1229104,"md5":"74e99b4462243e147194078407aac569","notes":"Même programme que la v0.33, sans le mot de passe Wi-Fi (gardé dans la carte)."}
+{"version":"v0.35 (2026-12-04 12:40)","bin":"capteur-fuite.bin","taille":1241792,"md5":"3025226f172537044f4b3414c0e809c1","notes":"Détail d'un palier en le touchant, décompte stable dès le démarrage de la pompe, noms des repères lisibles sur la coupe."}
