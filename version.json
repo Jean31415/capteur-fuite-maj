@@ -1,1 +1,1 @@
-{"version":"v0.36 (2026-12-04 13:00)","bin":"capteur-fuite.bin","taille":1245792,"md5":"752ad33806325448b3b23dfec0bee7dc","notes":"Vue de la paroi redessinée (équipements côte à côte, niveaux dans la marge) et spots dans les réglages."}
+{"version": "v0.37 (2026-12-05 08:25)", "bin": "capteur-fuite.bin", "taille": 1262592, "md5": "c2ef49579b7471fcbb607e77031b38fa", "notes": "Mode labo : acquisition rapide de chaque mesure et profil radar complet, courbe en direct des 10 dernières secondes."}
