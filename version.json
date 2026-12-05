@@ -1,1 +1,1 @@
-{"version": "v0.37 (2026-12-05 08:25)", "bin": "capteur-fuite.bin", "taille": 1262592, "md5": "c2ef49579b7471fcbb607e77031b38fa", "notes": "Mode labo : acquisition rapide de chaque mesure et profil radar complet, courbe en direct des 10 dernières secondes."}
+{"version": "v0.38 (2026-12-05 17:30)", "bin": "capteur-fuite.bin", "taille": 1263504, "md5": "b82b449f7ea879461ecf681ab584ab58", "notes": "Mode labo : courbe en direct corrigée, écart-type exact, temps restant, mémoire mieux partagée."}
