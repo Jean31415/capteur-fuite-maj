@@ -1,1 +1,1 @@
-{"version": "v0.40 (2026-12-06 20:10)", "bin": "capteur-fuite.bin", "taille": 1268928, "md5": "427255a589256309c3b4493d088467d2", "notes": "Deux constats au lieu d'une seule hauteur de fuite : pendant la descente (trou franc / fissure fine) et à l'arrêt. Le reste est celui de la v0.38."}
+{"version": "v0.41 (2026-12-06 21:45)", "bin": "capteur-fuite.bin", "taille": 1271616, "md5": "74761f2ec3de1341ddf3dcd9a2bb6a30", "notes": "Bandeau Radar ON / OFF en haut de la page, mis à jour chaque seconde. Le reste est celui de la v0.40 (deux constats)."}
