@@ -1,1 +1,1 @@
-{"version": "v0.38 (2026-12-05 17:30)", "bin": "capteur-fuite.bin", "taille": 1263504, "md5": "b82b449f7ea879461ecf681ab584ab58", "notes": "Mode labo : courbe en direct corrigée, écart-type exact, temps restant, mémoire mieux partagée."}
+{"version": "v0.39 banc (2026-12-06 16:45)", "bin": "capteur-banc.bin", "taille": 1112752, "md5": "8e257a5ba36ccf143b64f2e38476abcb", "notes": "Programme de banc : mesure par la phase sur un objet fixe, courbe réglable, incertitude (Allan), tendance. Retour à la v0.38 par un bouton."}
