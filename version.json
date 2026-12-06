@@ -1,1 +1,1 @@
-{"version": "v0.42 (2026-12-06 22:40)", "bin": "capteur-fuite.bin", "taille": 1272224, "md5": "e741fb4b9069491a78d79fb9d885bf8c", "notes": "Alimentation (sur USB / sur batterie) dans le bandeau du haut, vérifiée chaque seconde, à côté de Radar ON / OFF."}
+{"version": "v0.43 (2026-12-06 23:20)", "bin": "capteur-fuite.bin", "taille": 1275536, "md5": "7188445e430fbb29eb5b4d02c4dff49f", "notes": "Courbe du niveau : boutons « Tout voir » (toute la mesure, s'allonge seule) et « Suivre » (la fenêtre avance avec la mesure). Affichage seulement."}
