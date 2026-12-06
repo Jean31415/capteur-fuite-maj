@@ -1,1 +1,1 @@
-{"version": "v0.43 (2026-12-06 23:20)", "bin": "capteur-fuite.bin", "taille": 1275536, "md5": "7188445e430fbb29eb5b4d02c4dff49f", "notes": "Courbe du niveau : boutons « Tout voir » (toute la mesure, s'allonge seule) et « Suivre » (la fenêtre avance avec la mesure). Affichage seulement."}
+{"version": "v0.44 (2026-12-06 23:35)", "bin": "capteur-fuite.bin", "taille": 1276048, "md5": "2262beac3c9af086163c623539f62ffc", "notes": "Courbe : toucher un palier = sa partie comptée, puis le palier entier, en alternance ; toucher deux fois = toute la mesure. Affichage seulement."}
