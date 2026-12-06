@@ -1,1 +1,1 @@
-{"version": "v0.49 (2026-12-07 00:45)", "bin": "capteur-v0.49.bin", "taille": 1363904, "md5": "681ac3aea150b4d68929abae35b4376a", "notes": "Bandeau radar de hauteur fixe (plus de saut quand le Wi-Fi décroche) ; niveau au dixième de millimètre."}
+{"version": "v0.50 (2026-12-07 01:00)", "bin": "capteur-v0.50.bin", "taille": 1364464, "md5": "e134aa5628656c93ab1d9beffa766fe7", "notes": "Bandeau radar moins nerveux : une demande à la fois, toutes les 2 s ; « Injoignable » seulement après 8 s sans réponse."}
