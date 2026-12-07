@@ -1,1 +1,1 @@
-{"version": "v0.53 (2026-12-07 01:30)", "bin": "capteur-v0.53.bin", "taille": 1366128, "md5": "34afb049f2fd52388a12513b131ce183", "notes": "Bandeau radar : temps depuis la dernière mesure en temps réel ; « Radar ON » jusqu'à 8 s sans réponse, puis « Injoignable »."}
+{"version": "v0.54 (2026-12-07 14:15)", "bin": "capteur-v0.54.bin", "taille": 1379792, "md5": "fc137ab088f4b2879efa2a38bcf831f5", "notes": "Page principale revue : trois résultats en tête, fuite par palier sur la paroi, zoom à deux doigts, réglages en blocs, bouton Rapport PDF."}
