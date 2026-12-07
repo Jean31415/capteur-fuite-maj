@@ -1,1 +1,1 @@
-{"version": "v0.52 (2026-12-07 01:20)", "bin": "capteur-v0.52.bin", "taille": 1365392, "md5": "dedb73368f43a864eb905d8567d7f3f7", "notes": "Vue de la paroi : étiquettes alignées sur leur équipement, sans chevauchement ; dessin réduit si ça ne passe pas."}
+{"version": "v0.53 (2026-12-07 01:30)", "bin": "capteur-v0.53.bin", "taille": 1366128, "md5": "34afb049f2fd52388a12513b131ce183", "notes": "Bandeau radar : temps depuis la dernière mesure en temps réel ; « Radar ON » jusqu'à 8 s sans réponse, puis « Injoignable »."}
