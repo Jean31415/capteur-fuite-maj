@@ -1,1 +1,1 @@
-{"version": "v0.55 (2026-12-07 18:45)", "bin": "capteur-v0.55.bin", "taille": 1380288, "md5": "f7365ffc9f5d1e5dd7966e5219e05d44", "notes": "Nouvelle mesure : l'affichage de la mesure précédente est entièrement effacé."}
+{"version": "v0.56 (2026-12-09 01:30)", "bin": "capteur-v0.56.bin", "taille": 1381184, "md5": "6b7550329b3959eb997e63e754eb13e5", "notes": "Précision de la mesure affichée sous « Niveau mesuré » (écart-type d'un bloc de 10 s)."}
