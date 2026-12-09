@@ -1,1 +1,1 @@
-{"version": "v0.59 (2026-12-09 10:30)", "bin": "capteur-v0.59.bin", "taille": 1389296, "md5": "3bcdf082ed3f9f60363e93f224a79e23", "notes": "Bouton Calibration dans « État du capteur » : échos de 20 à 70 cm, CSV à télécharger."}
+{"version": "v0.60 (2026-12-09 10:50)", "bin": "capteur-v0.60.bin", "taille": 1390576, "md5": "571980258b9492d3899c8f4f97b38616", "notes": "Calibration : choix du profil radar (1, 2 ou 3)."}
