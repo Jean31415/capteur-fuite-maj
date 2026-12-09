@@ -1,1 +1,1 @@
-{"version": "v0.56 (2026-12-09 01:30)", "bin": "capteur-v0.56.bin", "taille": 1381184, "md5": "6b7550329b3959eb997e63e754eb13e5", "notes": "Précision de la mesure affichée sous « Niveau mesuré » (écart-type d'un bloc de 10 s)."}
+{"version": "v0.57 (2026-12-09 01:10)", "bin": "capteur-v0.57.bin", "taille": 1380848, "md5": "1dc5350f3c7f3e5c0f4d816e5e2d00e0", "notes": "Sous « Niveau mesuré » : écart-type du dernier bloc de 10 s (colonne ecart_type_mm du CSV)."}
