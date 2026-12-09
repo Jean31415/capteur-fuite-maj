@@ -1,1 +1,1 @@
-{"version": "v0.57 (2026-12-09 01:10)", "bin": "capteur-v0.57.bin", "taille": 1380848, "md5": "1dc5350f3c7f3e5c0f4d816e5e2d00e0", "notes": "Sous « Niveau mesuré » : écart-type du dernier bloc de 10 s (colonne ecart_type_mm du CSV)."}
+{"version": "v0.58 (2026-12-09 01:20)", "bin": "capteur-v0.58.bin", "taille": 1381664, "md5": "6044a473fb6f3be7e28bbc3f83197e2a", "notes": "La mise à jour disponible s'affiche sans recharger la page."}
